@@ -1,0 +1,27 @@
+@font-face {
+    font-family: "opensans";
+    src: url(Open_Sans/static/OpenSans-Regular.ttf);
+}
+
+body {
+    background-color: rgb(250, 227, 202);
+}
+
+.boxincenter {
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    background-color: rgb(253, 241, 229);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 10px solid rgb(108, 98, 88);
+    border-radius: 30px;
+}
+
+.hi {
+    
+    width: 244px;
+    height: 106px;
+    
+}
