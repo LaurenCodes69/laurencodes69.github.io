@@ -7,17 +7,14 @@ let wn = 0;
 
 function box() {
     height = window.innerHeight;
-    height *= 0.90;
     width = window.innerWidth;
-    width *= 0.90;
-
-
+    
     if (width < height) {
-        document.getElementById("boxincenter").style.height = `${width}px`;
-        document.getElementById("boxincenter").style.width = `${width}px`;
+        document.getElementById("boxincenter").style.height = `90vw`;
+        document.getElementById("boxincenter").style.width = `90vw`;
     } else {
-        document.getElementById("boxincenter").style.height = `${height}px`;
-        document.getElementById("boxincenter").style.width = `${height}px`;
+        document.getElementById("boxincenter").style.height = `90vh`;
+        document.getElementById("boxincenter").style.width = `90vh`;
     }
 }
 
