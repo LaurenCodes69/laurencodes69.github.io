@@ -12,6 +12,8 @@ function box() {
     if (width < height) {
         document.getElementById("boxincenter").style.height = `90vw`;
         document.getElementById("boxincenter").style.width = `90vw`;
+
+        
     } else {
         document.getElementById("boxincenter").style.height = `90vh`;
         document.getElementById("boxincenter").style.width = `90vh`;
