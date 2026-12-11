@@ -1,6 +1,6 @@
 @font-face {
-    font-family: "hydrogen";
-    src: url(Oxygen_Mono/OxygenMono-Regular.ttf);
+    font-family: "airplane";
+    src: url(jetbrains_mono/JetBrainsMono-VariableFont_wght.ttf);
 }
 
 body {
@@ -8,12 +8,12 @@ body {
 }
 
 .creditpage {
-    font-family: "hydrogren", sans-serif;
+    font-family: "airplane", sans-serif;
     color: rgb(212, 212, 212);
 }
 
 .backbutton {
-    color: rgb(212, 212, 212);
+    color: rgb(79, 154, 229);
 }
 
 .boxincenter {
@@ -52,7 +52,7 @@ body {
 
 .credit {
     color: rgb(212, 212, 212);
-    font-size: 16px;
+    font-size: 20px;
     font-family: "hydrogen", sans-serif;
 }
 
