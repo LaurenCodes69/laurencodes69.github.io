@@ -27,13 +27,6 @@ body {
 
 }
 
-.hi {
-    
-    width: 244px;
-    height: 106px;
-    
-}
-
 .namething {
     display: flex;
     justify-content: center;
@@ -54,6 +47,7 @@ body {
     color: rgb(212, 212, 212);
     font-size: 20px;
     font-family: "hydrogen", sans-serif;
+    font-weight: 700;
 }
 
 .topbox {
@@ -84,4 +78,9 @@ body {
     width: 100%;
     align-items: center;
     justify-content: center;
+}
+
+.hello {
+    font-family: "airplane", sans-serif;
+    font-weight: 700;
 }
